@@ -86,7 +86,7 @@ CyberShield-v2/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Devanshsainn/password-leak-checker.git
+git clone https://github.com/saachirao/password-leak-checker.git
 ```
 
 Go to the project folder:
@@ -126,7 +126,7 @@ python app.py
 Open:
 
 ```
-http://localhost:5000
+http://localhost:5001
 ```
 
 ---
@@ -150,7 +150,7 @@ docker build -t cybershield .
 Run:
 
 ```bash
-docker run -p 5000:5000 cybershield
+docker run -p 5001:5001 cybershield
 ```
 
 Or use Docker Compose:
@@ -235,7 +235,7 @@ Automated CI pipeline running unit tests on every push and pull request.
 
 ## 👨‍💻 Author
 
-**Devansh Saini**
+**Saachi Rao**
 
 B.Tech Computer Science Student
 
@@ -248,7 +248,7 @@ Interested in:
 
 GitHub:
 
-https://github.com/Devanshsainn
+https://github.com/saachirao
 
 ---
 
